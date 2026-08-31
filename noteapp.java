@@ -12,13 +12,15 @@ public class NoteApp {
               System.out.println("3. Exit");
               System.out.print("Choose an option: ");
               int choice = scanner.nextInt();
-              scanner.nextLine(); // Consume newline
-    
+              scanner.nextLine(); 
+
               if (choice == 1) {
                 System.out.print("Enter your note: ");
                 String note = scanner.nextLine();
                 notes.add(note);
-                System.out.println("Note added!");
+                
+
+                     System.out.println("Note added!");
               } else if (choice == 2) {
                 System.out.println("Your Notes:");
                 for (int i = 0; i < notes.size(); i++) {
